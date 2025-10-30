@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+    background: #fff;
+    color: #000;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+  }
+  @keyframes spin-border {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  
+  .spin-border {
+    animation: spin-border 2s linear infinite;
+    background: conic-gradient(from 0deg, #9333ea, #06b6d4, #9333ea, #3b82f6);
+    border-radius: 9999px;
+  }
